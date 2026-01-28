@@ -1,3 +1,8 @@
+This is a first attempt at adding context to be used in the ByCS Chat block with agentic mode. See
+
+(Agentic mode is not in the main branch at the type of writing)
+https://github.com/bycs-lp/moodle-block_ai_chat
+
 # Creating STACK Questions for Mathematics in Moodle
 
 ## Introduction to STACK
